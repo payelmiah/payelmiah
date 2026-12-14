@@ -2,7 +2,7 @@
   <img src="assets/hero.svg" width="100%" alt="Payel Miah — AI Engineer" />
 </p>
 
-I'm an AI engineer working on large language models and applied machine learning, currently doing my MSc in Artificial Intelligence at FAU Erlangen-Nürnberg.
+I'm an AI engineer working on large language models and applied machine learning, currently doing my MSc in Artificial Intelligence at FAU.
 
 Before that, I spent over two years building data pipelines and machine learning models in production. Today my focus is LLM applications: turning unstructured documents into reliable, structured output and serving it through clean APIs.
 
