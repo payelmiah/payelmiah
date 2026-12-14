@@ -10,8 +10,8 @@ Before that, I spent over two years building data pipelines and machine learning
 
 #### Now
 
-- 📚 MSc coursework in Deep Learning, Pattern Recognition and Human-Computer Interaction
-- 🔎 Building with LLMs: retrieval-augmented generation, structured output, and vision/audio language models
+- MSc coursework in Deep Learning, Pattern Recognition and Human-Computer Interaction
+- Building with LLMs: retrieval-augmented generation, structured output, and vision/audio language models
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
