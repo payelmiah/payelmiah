@@ -19,7 +19,7 @@ Before that, I spent over two years building data pipelines and machine learning
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[AI Study Assistant](https://github.com/payelmiah/Study-Assistant-for-Students)** | LLM pipeline that turns lecture PDFs into summaries and exam questions | Python · OpenAI API · FastAPI |
+| **[AI Study Assistant](https://github.com/payelmiah/Study-Assistant-for-Students)** | LLM pipeline that turns lecture PDFs into summaries and exam questions | Python · Hugging Face · FastAPI |
 | **[Eye-Gaze Mouse Control](https://github.com/payelmiah/Mouse_Cursor_Movement_Control_Using_Eye_Gaze)** | Hands-free cursor control with computer vision, [published at IEEE](https://ieeexplore.ieee.org/document/10121742) | Python · MediaPipe · OpenCV |
 | **[Metro Rail Forecasting](https://github.com/payelmiah/Bangladesh_Metro_Rail_Entry_and_Exit_Future_detection)** | Passenger-flow prediction for the Dhaka Metro Rail | Python · scikit-learn |
 
