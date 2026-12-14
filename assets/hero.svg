@@ -12,7 +12,6 @@
       .fade1{animation:in 1.2s ease-out .2s backwards}
       .fade2{animation:in 1.2s ease-out .7s backwards}
       .fade3{animation:in 1.2s ease-out 1.2s backwards}
-      .fade4{animation:in 1.2s ease-out 1.7s backwards}
       @keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
       .node{fill:#e6edf3}
       .pulse{animation:pulse 3s ease-in-out infinite}
@@ -20,8 +19,6 @@
       .line{stroke:#ffffff;stroke-opacity:.1;stroke-width:1}
       .shine{animation:shine 6s linear infinite}
       @keyframes shine{from{transform:translateX(-1200px)}to{transform:translateX(1200px)}}
-      .live{animation:live 2s ease-in-out infinite}
-      @keyframes live{0%,100%{opacity:1}50%{opacity:.3}}
       @media (prefers-reduced-motion: reduce){*{animation:none!important}}
     </style>
   </defs>
@@ -63,15 +60,10 @@
       </g>
     </g>
     <g transform="translate(72,0)">
-      <text class="fade1" x="0" y="100" font-size="15" letter-spacing="3" fill="#22d3ee" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">AI ENGINEER</text>
-      <text class="fade2" x="0" y="172" font-size="68" font-weight="700" fill="#f0f6fc" letter-spacing="-1.5">Payel Miah</text>
-      <text class="fade3" x="0" y="218" font-size="22" fill="#9da7b3">LLM applications · RAG · Applied machine learning</text>
-      <text class="fade3" x="0" y="256" font-size="14" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">MSc Artificial Intelligence — FAU Erlangen-Nürnberg</text>
-      <g class="fade4" transform="translate(0,282)">
-        <rect width="362" height="34" rx="17" fill="#22d3ee" fill-opacity=".08" stroke="#22d3ee" stroke-opacity=".35"/>
-        <circle class="live" cx="20" cy="17" r="4.5" fill="#3fb950"/>
-        <text x="34" y="22" font-size="14" fill="#c9d1d9">Open to Werkstudent AI/ML roles · Nuremberg</text>
-      </g>
+      <text class="fade1" x="0" y="118" font-size="15" letter-spacing="3" fill="#22d3ee" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">AI ENGINEER</text>
+      <text class="fade2" x="0" y="190" font-size="68" font-weight="700" fill="#f0f6fc" letter-spacing="-1.5">Payel Miah</text>
+      <text class="fade3" x="0" y="236" font-size="22" fill="#9da7b3">LLM applications · RAG · Applied machine learning</text>
+      <text class="fade3" x="0" y="282" font-size="14" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">MSc Artificial Intelligence — FAU Erlangen-Nürnberg</text>
     </g>
     <rect class="shine" x="0" y="356" width="400" height="4" fill="url(#edge)"/>
     <rect width="1200" height="360" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".08"/>

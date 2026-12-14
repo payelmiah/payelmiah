@@ -6,8 +6,6 @@ I'm an AI engineer working on large language models and applied machine learning
 
 Before that, I spent over two years building data pipelines and machine learning models in production. Today my focus is LLM applications: turning unstructured documents into reliable, structured output and serving it through clean APIs.
 
-> **Open to Werkstudent / working-student roles in AI & ML** in Erlangen, Nuremberg or Munich. [Get in touch](mailto:payelcse654@gmail.com).
-
 <img src="assets/divider.svg" width="100%" alt="" />
 
 #### Now
@@ -34,6 +32,8 @@ Before that, I spent over two years building data pipelines and machine learning
 **LLM tooling:** OpenAI API · Hugging Face Transformers · LangChain · RAG · vector databases · SQL
 
 <img src="assets/divider.svg" width="100%" alt="" />
+
+Want to build something with LLMs together? Let's talk.
 
 <p>
   <a href="https://www.linkedin.com/in/payel-miah-29b98b17a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
