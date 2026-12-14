@@ -27,16 +27,10 @@ Before that, I spent over two years building data pipelines and machine learning
 
 #### Stack
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,postgres,docker,git,aws,gcp,linux&theme=dark&perline=12" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, PostgreSQL, Docker, Git, AWS, GCP, Linux" />
-
-**LLM tooling:** OpenAI API · Hugging Face Transformers · LangChain · RAG · vector databases · SQL
+**Machine learning** &nbsp; Python · PyTorch · TensorFlow · scikit-learn · OpenCV<br>
+**LLMs** &nbsp; OpenAI API · Hugging Face Transformers · LangChain · RAG · vector databases<br>
+**Engineering** &nbsp; FastAPI · SQL · PostgreSQL · Docker · Git · Linux · AWS · GCP
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-Want to build something with LLMs together? Let's talk.
-
-<p>
-  <a href="https://www.linkedin.com/in/payel-miah-29b98b17a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:payelcse654@gmail.com"><img src="https://img.shields.io/badge/Email-22d3ee?style=flat-square&logo=gmail&logoColor=0b0f17" alt="Email" /></a>
-  <a href="https://ieeexplore.ieee.org/document/10121742"><img src="https://img.shields.io/badge/IEEE-publication-6366f1?style=flat-square&logo=ieee&logoColor=white" alt="IEEE publication" /></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/payel-miah-29b98b17a) &nbsp;·&nbsp; [Email](mailto:payelcse654@gmail.com) &nbsp;·&nbsp; [IEEE publication](https://ieeexplore.ieee.org/document/10121742)
