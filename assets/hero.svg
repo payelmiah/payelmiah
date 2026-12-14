@@ -63,7 +63,7 @@
       <text class="fade1" x="0" y="118" font-size="15" letter-spacing="3" fill="#22d3ee" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">AI ENGINEER</text>
       <text class="fade2" x="0" y="190" font-size="68" font-weight="700" fill="#f0f6fc" letter-spacing="-1.5">Payel Miah</text>
       <text class="fade3" x="0" y="236" font-size="22" fill="#9da7b3">LLM applications · RAG · Applied machine learning</text>
-      <text class="fade3" x="0" y="282" font-size="14" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">MSc Artificial Intelligence — FAU</text>
+      <text class="fade3" x="0" y="282" font-size="14" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">MSc Artificial Intelligence — FAU Erlangen-Nürnberg</text>
     </g>
     <rect class="shine" x="0" y="356" width="400" height="4" fill="url(#edge)"/>
     <rect width="1200" height="360" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
